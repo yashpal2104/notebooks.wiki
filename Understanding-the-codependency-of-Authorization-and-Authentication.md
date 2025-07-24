@@ -29,7 +29,7 @@ type ResourcePolicy struct {
 ### 2. Response Envelope Pattern
 
 #### Type Definition
-We use a [Type Alias](https://go.dev/blog/alias-names)](https://go.dev/blog/alias-names) called `NamespaceListEnvelope` with a generic envelope structure:
+We use a [Type Alias](https://go.dev/blog/alias-names) called `NamespaceListEnvelope` with a generic envelope structure:
 
 ```go
 type Envelope[D any] struct {
